@@ -1,8 +1,10 @@
-In order to import your data into Ohana API, you must first prepare a set of CSV files that adhere to the [Human Services Data Specification](https://github.com/codeforamerica/OpenReferral) specification.
+Ohana can load CSV files that adhere to [Human Services Data Specification](https://github.com/openreferral/specification) specification. Not all sets of files that are valid HSDS can be loaded into Ohana, so please check the list below for details of what's required for Ohana. 
 
-Below is a list of all the CSV files you will need to prepare, along with a description of the columns in each file. Note that there are a few differences between the OpenReferral spec and what's listed here. If you are producing data from scratch, you can either use the Admin interface that's built into the Ohana API app, or our Google Spreadsheets [template](https://docs.google.com/spreadsheets/d/1qkysLj5MAAvaysuac_9H0hOvTAb1aJEMhUVJAECmj2c/edit#gid=1983571683) that you can copy to your own account, and then use to fill in your data.
+The list below details all the CSV files you will need to prepare, along with a description of the columns in each file. 
 
-If you end up using the template, when you export each tab as a CSV file, make sure to rename each file so that it only contains the pluralized table name, all in lowercase, such as `organizations.csv`. If you're comfortable with the command line, you can use our script to [automatically generate the CSV files from your spreadsheet](https://github.com/codeforamerica/ohana-api/wiki/Automatically-generate-CSV-files-from-a-HSDS-Google-spreadsheet).
+If you are producing data from scratch, you can either use the Admin interface that's built into the Ohana API app, or our Google Spreadsheets [template](https://docs.google.com/spreadsheets/d/1qkysLj5MAAvaysuac_9H0hOvTAb1aJEMhUVJAECmj2c/edit#gid=1983571683) that you can copy to your own account, and then fill in your data before exporting to load into Ohana.
+
+If you use the template, ensure that when you export each tab as a CSV file you rename each file so that it only contains the pluralized table name, all in lowercase, e.g. `organizations.csv`. If you're comfortable with the command line, you can use our script to [automatically generate the CSV files from your spreadsheet](https://github.com/codeforamerica/ohana-api/wiki/Automatically-generate-CSV-files-from-a-HSDS-Google-spreadsheet).
 
 For each table, make sure each row has a unique `id`, and that the `id` is an integer.
 
