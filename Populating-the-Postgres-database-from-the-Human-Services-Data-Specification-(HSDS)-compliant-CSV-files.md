@@ -1,4 +1,4 @@
-Ohana can load CSV files that adhere to [Human Services Data Specification](https://github.com/openreferral/specification) specification. Not all sets of files that are valid HSDS can be loaded into Ohana, so please check the list below for details of what's required for Ohana. 
+Ohana can load CSV files that adhere to the [Human Services Data Specification](https://github.com/openreferral/specification). Not all sets of files that are valid HSDS can be loaded into Ohana, so please check the list below for details of what's required for Ohana. 
 
 The list below details all the CSV files you will need to prepare, along with a description of the columns in each file. 
 
