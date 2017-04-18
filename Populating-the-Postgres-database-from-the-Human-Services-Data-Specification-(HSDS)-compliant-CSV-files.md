@@ -115,7 +115,7 @@ One or more of the following strings:
 
 ### phones.csv (required)
 | Column | Requirement | Detail |
-|:-----|:-----|:---------|:-------|
+|:-----|:---------|:-------|
 | id | required | The phone's unique id, starting at 1.
 | location_id | required if the phone is meant to be added at the location level | The ID of the location that the phone belongs to.
 | contact_id | required if the phone is meant to be added at the contact level | The ID of the contact that the phone belongs to.
