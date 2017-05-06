@@ -1,4 +1,4 @@
-##Installation
+## Installation
 
 ### Ohana
 To install and run the API on your computer, follow the [installation instructions](https://github.com/codeforamerica/ohana-api/blob/master/INSTALL.md).
@@ -13,7 +13,7 @@ To install and run the API on your computer, follow the [installation instructio
 
 [[Installing Redis]]
 
-##Customization
+## Customization
 [[Customizing the attributes returned by the API]]
 
 [[Customizing the geocoding configuration]]
@@ -22,8 +22,8 @@ To install and run the API on your computer, follow the [installation instructio
 
 [[Taxonomy basics]]
 
-##Admin Interface
+## Admin Interface
 [[Admin interface basics]]
 
-##Deployment
+## Deployment
 [[How to deploy the Ohana API to your Heroku account]]
