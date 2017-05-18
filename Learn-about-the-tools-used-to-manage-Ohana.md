@@ -19,6 +19,6 @@ For those who do not have a background in computer science, web development, or 
 * [Learn Ruby from Codecademy](https://www.codecademy.com/learn/ruby)
 * You can also find a [Ruby Meetup](https://www.meetup.com/topics/ruby/) in your community
 
-# PostgresSQL
+# PostgreSQL
 
 * [Learn SQL from Codecademy](https://www.codecademy.com/learn/learn-sql)
