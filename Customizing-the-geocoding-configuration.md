@@ -8,7 +8,7 @@ If you'd like to cache geocoding requests to improve your app's performance, rea
 ```ruby
 require 'redis'
 
-REDIS = Redis.connect(url: ENV['REDISTOGO_URL'])
+REDIS = Redis.new(url: ENV['REDISTOGO_URL'])
 
 Geocoder.configure(
   lookup: :google,
